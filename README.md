@@ -6,7 +6,7 @@ quatro cartas — com pronúncia em áudio disponível a qualquer momento.
 
 Interface em português, conteúdo em inglês. Visual inspirado em consoles portáteis.
 
-**▶️ Jogar agora:** https://felipeaguiarcode.github.io/english-card-games/
+**▶️ Jogar agora:** https://digitalinnovationone.github.io/english-card-game/
 
 ---
 
@@ -96,8 +96,8 @@ ficam com `◌` para revisar. **Clique em qualquer item do Codex para ouvir a pr
 Não há instalação. Clone e abra:
 
 ```bash
-git clone https://github.com/felipeAguiarCode/english-card-games.git
-cd english-card-games
+git clone https://github.com/digitalinnovationone/english-card-game.git
+cd english-card-game
 start index.html          # Windows  (macOS: open index.html)
 ```
 
